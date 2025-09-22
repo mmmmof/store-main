@@ -1,0 +1,204 @@
+/* إعدادات عامة */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    background-color: #333;
+    z-index: 999;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 10px 0;
+}
+
+.navbar a {
+    color: white !important;
+}
+
+.page {
+    padding-top: 70px; /* لتجنب التداخل مع Navbar */
+}
+
+.full-screen {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.bg-home {
+    background: url('photo/istockphoto-2178387814-612x612.webp') no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+/* تخصيص شكل صندوق الأحذية */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* تصميم صفحة المنتجات */
+#products {
+    background-color: #fff;
+    padding: 40px 20px;
+}
+
+.shoe-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 أعمدة */
+    gap: 20px;
+    justify-items: center;
+}
+
+.shoe-box {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 250px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.shoe-box:hover {
+    transform: scale(1.05);
+}
+
+.shoe-box img {
+    width: 100%;
+    height: auto;
+}
+
+.shoe-info {
+    padding: 20px;
+    display: none; /* مخفي حتى يتم الضغط */
+}
+
+.shoe-info h4 {
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.shoe-info p {
+    font-size: 16px;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+/* عند الضغط على الحذاء */
+.shoe-box.active .shoe-info {
+    display: block; /* يظهر التفاصيل */
+}
+
+/* تصميم مربع التفاصيل */
+#shoe-details {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    padding: 30px;
+    width: 80%;
+    max-width: 500px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    z-index: 1000;
+}
+
+.shoe-details-container {
+    text-align: center;
+}
+
+#shoe-detail-content h4 {
+    font-size: 24px;
+    color: #333;
+}
+
+#shoe-detail-content p {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+/* تصميم مربع إدخال الرقم */
+#phone-box {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    padding: 30px;
+    width: 80%;
+    max-width: 400px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    text-align: center;
+    z-index: 1000;
+}
+
+#phone-box label {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 15px;
+    display: block;
+}
+
+#phone-box input {
+    padding: 12px;
+    font-size: 16px;
+    width: 100%;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+#phone-box input:focus {
+    border-color: #ff6600;
+}
+
+#phone-box button {
+    padding: 12px 20px;
+    background-color: #ff6600;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+#phone-box button:hover {
+    background-color: #cc5200;
+}
+
+/* رسالة الخطأ */
+#error-message {
+    color: #f44336;
+    font-size: 14px;
+    margin-top: 10px;
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .shoe-box {
+        width: 48%;
+    }
+}
+
+@media (max-width: 576px) {
+    .shoe-box {
+        width: 100%;
+    }
+}
